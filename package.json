@@ -1,0 +1,1 @@
+{"description":"The GPS Has No Idea Where You Are — a single GPS-voiced one-liner for the make.fun bounty","license":"MIT","main":"main.ts","name":"makefun-gps-no-idea","scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
